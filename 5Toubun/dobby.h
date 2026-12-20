@@ -1,5 +1,4 @@
-#ifndef dobby_h
-#define dobby_h
+#pragma once
 
 #include <stdint.h>
 
