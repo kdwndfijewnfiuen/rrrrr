@@ -1,10 +1,11 @@
 #ifndef dobby_h
 #define dobby_h
 
+#include <stdint.h>
+
 #ifdef __cplusplus
 extern "C" {
 #endif
-
 #include <stdbool.h>
 #include <stdint.h>
 
