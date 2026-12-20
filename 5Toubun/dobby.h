@@ -1,12 +1,11 @@
 #pragma once
 
 #include <stdint.h>
+#include <stdbool.h>
 
 #ifdef __cplusplus
 extern "C" {
 #endif
-#include <stdbool.h>
-#include <stdint.h>
 
 typedef uintptr_t addr_t;
 typedef uint32_t addr32_t;
